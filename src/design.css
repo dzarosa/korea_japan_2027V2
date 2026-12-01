@@ -498,6 +498,146 @@ button {
     margin-top: 8px;
 }
 
+.reise-inhalt {
+    max-width: 1280px;
+    margin-inline: auto;
+}
+
+.reise-details {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: clamp(24px, 5vw, 64px);
+}
+
+.wetter-karte {
+    min-width: 0;
+}
+
+.wetter-aktuell {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 0;
+}
+
+.wetter-icon {
+    font-size: 2rem;
+}
+
+.wetter-temperatur {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    line-height: 1;
+}
+
+.wetter-einheit {
+    font-size: 1rem;
+}
+
+.wetter-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+}
+
+.wetter-chip,
+.wetter-hinweis,
+.wetter-quelle {
+    color: var(--muted);
+}
+
+.wetter-chip,
+.wetter-hinweis,
+.wetter-fehler,
+.wetter-tag {
+    font-size: 0.875rem;
+}
+
+.wetter-tage {
+    list-style: none;
+}
+
+.wetter-tag {
+    display: grid;
+    grid-template-columns: minmax(4.5rem, auto) 1.25rem 3.75rem minmax(0, 1fr) 4rem;
+    align-items: center;
+    gap: 6px;
+    min-height: 40px;
+    border-bottom: 1px solid var(--border);
+}
+
+.wetter-tag.heute .wt-datum,
+.wt-max {
+    font-weight: 700;
+}
+
+.wt-temp {
+    display: flex;
+    justify-content: space-between;
+}
+
+.wt-min {
+    color: var(--muted);
+}
+
+.wt-regen {
+    text-align: right;
+}
+
+.wt-balken {
+    position: relative;
+    height: 6px;
+    overflow: hidden;
+    border-radius: 6px;
+    background: var(--border);
+}
+
+.wt-balken-fill {
+    position: absolute;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+}
+
+.wetter-quelle,
+.wetter-hinweis,
+.wetter-fehler {
+    margin-top: 12px;
+}
+
+.wetter-fehler {
+    margin-bottom: 12px;
+    color: var(--danger);
+}
+
+.wetter-skeleton {
+    display: grid;
+    gap: 12px;
+    padding-top: 16px;
+}
+
+.sk-hero,
+.sk-karte {
+    border-radius: 4px;
+    background: var(--border);
+}
+
+.sk-hero {
+    width: 65%;
+    height: 52px;
+}
+
+.sk-reihe {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+}
+
+.sk-karte {
+    height: 32px;
+}
+
 .dist-summary {
     margin-top: 16px;
     padding: 16px;
@@ -1450,6 +1590,11 @@ button.status-badge {
 
 /* Responsive Darstellung */
 @media (max-width: 900px) {
+    .reise-details {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
     body {
         overflow-x: hidden;
     }
