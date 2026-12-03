@@ -352,4 +352,4 @@ Vor allem bei KI-Anfragen kann es vorkommen, dass ein Modell vorübergehend nich
 Zur Steigerung der Ausfallsicherheit könnte die Anwendung bei temporären Fehlern der Gemini-API automatisch ein alternatives Modell wählen und fehlgeschlagene Anfragen mit zunehmender Verzögerung (Exponential Backoff) wiederholen. 
 Dies könnte eine sinnvolle zukünftige Erweiterung sein.
 
-2. Ein neuer lighthouse-Accesibility-Report ist erstellt worden mit eine Scort von 96/100
+2. Ein neuer lighthouse-Accesibility-Report ist erstellt worden mit eine Score von 96/100
