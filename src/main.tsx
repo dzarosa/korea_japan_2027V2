@@ -1,13 +1,14 @@
+// Einstiegspunkt: rendert die App-Komponente in den DOM (Modul 04).
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import App from './App';
+import Web from './web';
 import './design.css';
 
-const root = document.getElementById('root');
-if (!root) throw new Error('Das App-Element fehlt in index.html.');
+const wurzel = document.getElementById('root');
+if (!wurzel) throw new Error('Root-Element #root wurde nicht gefunden.');
 
-createRoot(root).render(
+createRoot(wurzel).render(
     <StrictMode>
-        <App />
+        <Web />
     </StrictMode>,
 );
