@@ -2,16 +2,15 @@
 // Der API-Schlüssel liegt ausschließlich in der .env-Datei und wird nicht im Frontend veröffentlicht.
 
 import type { GeminiInhalt, GeminiRequest, GeminiStreamChunk, Nachricht } from '../typen/ki';
-
 const API_SCHLUESSEL = import.meta.env.VITE_GEMINI_API_KEY as string | undefined;
-const MODELL = (import.meta.env.VITE_GEMINI_MODEL as string | undefined) ?? 'gemini-3.8-flash';
+const MODELL = (import.meta.env.VITE_GEMINI_MODEL as string | undefined) ?? 'gemini-3.5-flash-lite';
 
 const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODELL}:streamGenerateContent?alt=sse`;
 // Wahr wenn der API-Schlüssel gesetzt ist (in .env), sonst false
 export function kiVerfuegbar(): boolean {
     return Boolean(API_SCHLUESSEL);
 }
-// KI-Modellname (z.B. "gemini-3.8-flash"), wie in .env gesetzt oder Standardwert
+// KI-Modellname ("gemini-3.5-flash-lite"), wie in .env gesetzt oder Standardwert
 export function kiModellName(): string {
     return MODELL;
 }
@@ -50,7 +49,6 @@ export async function stromAntwort(
         body: JSON.stringify(requestBody),
         signal,
     });
-
     if (!antwort.ok) {
         const fehlerText = await antwort.text();
         throw new Error(`Gemini-API Fehler ${antwort.status}: ${fehlerText.slice(0, 300)}`);
