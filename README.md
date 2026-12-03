@@ -16,7 +16,9 @@ Damit wollen wir nicht nur die Anforderungen der Lehrveranstaltung erfüllen, so
 Projektlinks
 
 GitHub-Repository: https://github.com/dzarosa/korea_japan_2027V2
+
 Vorgängerversion (ESA 1): https://github.com/dzarosa/korea_japan_2027
+
 GitHub Pages: https://dzarosa.github.io/korea_japan_2027V2/
 
 # 2. Funktionsumfang
@@ -104,6 +106,7 @@ Die Integration erfolgt über HTTP-Anfragen. Mithilfe von Streaming müssen Benu
 
 Für eine bessere Trennung von Benutzeroberfläche, Zustandsverwaltung, Datenmodellen und externen Schnittstellen haben wir die Anwendung in verschiedene Bereiche unterteilt.
 
+```text
 korea_japan_2027V2/
 ├── .github/
 │   └── workflows/
@@ -153,7 +156,7 @@ korea_japan_2027V2/
         ├── imp_export.ts
         └── synchro.ts
 
-
+```
 ### Beschreibung der Projektstruktur
 
 | Verzeichnis / Datei | Beschreibung |
