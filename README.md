@@ -199,6 +199,7 @@ Voraussetzungen:
 ## 6.1 Repository klonen
 
 git clone https://github.com/dzarosa/korea_japan_2027V2.git
+
 cd korea_japan_2027V2
 
 ##  6.2 Abhängigkeiten installieren
