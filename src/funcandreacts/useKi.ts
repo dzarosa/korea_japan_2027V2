@@ -17,7 +17,6 @@ interface UseKIErgebnis {
 }
 export function useKI(optionen: UseKIOptionen = {}): UseKIErgebnis {
     const { systemPrompt = '', maxNachrichten = 20 } = optionen;
-
     const [nachrichten, setNachrichten] = useState<Nachricht[]>([]);
     const [isStreaming, setIsStreaming] = useState<boolean>(false);
     const [fehler, setFehler] = useState<string | null>(null);
@@ -31,10 +30,8 @@ export function useKI(optionen: UseKIOptionen = {}): UseKIErgebnis {
             setNachrichten([...verlauf, { role: 'assistant', content: '' }]);
             setFehler(null);
             setIsStreaming(true);
-
             const controller = new AbortController();
             abortRef.current = controller;
-
             try {
                 await stromAntwort(verlauf, systemPrompt, controller.signal, (token) => {
                     // Funktionale Form: jeder Token wird an die letzte Nachricht angehängt
