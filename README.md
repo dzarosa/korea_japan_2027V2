@@ -271,7 +271,7 @@ Da externe Schnittstellen nicht stets erreichbar sind, berücksichtigen wir unte
  Während der Anfrage wird ein Ladezustand angezeigt.
 
     - Success: Darstellung der erfolgreich geladenen Wetterdaten.
-    - Error. Es wird eine Fehlermeldung angezeigt und die Möglichkeit eines erneuten Ladeversuchs geboten.
+    - Error: Es wird eine Fehlermeldung angezeigt und die Möglichkeit eines erneuten Ladeversuchs geboten.
 
 Für den Abbruch laufender KI-Anfragen verwenden wir den AbortController.
 
