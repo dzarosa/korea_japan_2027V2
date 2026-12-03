@@ -1,6 +1,4 @@
-# Korea & Japan 2027
-
-D# Korea & Japan 2027 – V2
+# Korea & Japan 2027 – V2
 
 Front-End-Development (SED502), Einsendeaufgabe 2 (ESA 2): Weiterentwicklung der Webanwendung aus ESA 1.
 
