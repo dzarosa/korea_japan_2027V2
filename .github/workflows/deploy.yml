@@ -1,6 +1,4 @@
-
 name: Deploy Korea Japan 2027 V2
-
 on:
   push:
     branches: ['main']
@@ -10,51 +8,47 @@ permissions:
   contents: read
   pages: write
   id-token: write
-
 concurrency:
   group: pages
   cancel-in-progress: true
-
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
+      # Repository herunterladen
       - name: Repository herunterladen
-        uses: actions/checkout@v4
-
+        uses: actions/checkout@v6
+      # Node.js 24 einrichten
       - name: Node.js einrichten
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
-          node-version: '22'
+          node-version: '24'
           cache: npm
-
+      # Projektabhaengigkeiten installieren
       - name: Abhaengigkeiten installieren
         run: npm ci
-
+      # Produktionsversion mit Gemini-Konfiguration erstellen
       - name: Produktionsbuild erstellen
         env:
           VITE_GEMINI_API_KEY: ${{ secrets.VITE_GEMINI_API_KEY }}
           VITE_GEMINI_MODEL: ${{ vars.VITE_GEMINI_MODEL }}
         run: npm run build
-
+      # GitHub Pages konfigurieren
       - name: GitHub Pages konfigurieren
-        uses: actions/configure-pages@v5
-
+        uses: actions/configure-pages@v6
+      # Generierten dist-Ordner bereitstellen
       - name: Produktionsdateien hochladen
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ./dist
-
+  # Webseite auf GitHub Pages veroeffentlichen
   deploy:
     needs: build
     runs-on: ubuntu-latest
-
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
     steps:
       - name: Webseite veroeffentlichen
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
