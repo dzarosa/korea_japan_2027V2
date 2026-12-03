@@ -18,7 +18,7 @@ Vorgängerversion (ESA 1): https://github.com/dzarosa/korea_japan_2027
 
 GitHub Pages: https://dzarosa.github.io/korea_japan_2027V2/
 
-## Hineweis: KI-Regieassistent/KI-Briefing ersichtlich erst nach der Anmeldung (Logindaten in Zusäzliche Informationen)
+## Hineweis: KI-Reiseassistent/KI-Briefing ersichtlich erst nach der Anmeldung (Logindaten in Zusäzliche Informationen)
 
 # 2. Funktionsumfang
 ## 2.1 Reiseplanung
