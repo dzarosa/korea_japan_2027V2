@@ -33,6 +33,9 @@ jobs:
         run: npm ci
 
       - name: Produktionsbuild erstellen
+        env:
+          VITE_GEMINI_API_KEY: ${{ secrets.VITE_GEMINI_API_KEY }}
+          VITE_GEMINI_MODEL: ${{ vars.VITE_GEMINI_MODEL }}
         run: npm run build
 
       - name: GitHub Pages konfigurieren
