@@ -1,23 +1,29 @@
 {
-  "name": "korea-japan-2027",
-  "version": "0.1.0",
+  "name": "korea-japan-reise",
   "private": true,
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "typecheck": "tsc --noEmit",
-    "build": "npm run typecheck && vite build",
-    "preview": "vite preview"
-  },
-  "dependencies": {
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "build:pages": "tsc -b && vite build --base=/korea_japan_2027/",
+    "predeploy": "npm run build:pages",
+    "deploy": "gh-pages -d dist"
   },
   "devDependencies": {
-    "@types/react": "^19.2.0",
-    "@types/react-dom": "^19.2.0",
-    "@vitejs/plugin-react": "^6.0.0",
+    "@types/leaflet": "^1.9.22",
+    "@types/node": "^24.10.1",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "gh-pages": "^6.3.0",
     "typescript": "~5.9.3",
-    "vite": "^8.0.0"
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.7"
   }
 }
