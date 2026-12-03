@@ -1,4 +1,4 @@
-import type { ItineraryDay, LocationPoint } from './types';
+import type { ItineraryDay, LocationPoint } from '../types';
 
 /* Geodaten und Tagesplanung */
 export const LOC: Record<string, LocationPoint> = {
