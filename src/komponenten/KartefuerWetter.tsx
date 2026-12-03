@@ -4,7 +4,7 @@
 import { useWetter } from '../funcandreacts/useWetter';
 import { wetterBeschreibung, wetterDatumLabel } from '../integrationen/wetter';
 
-interface WetterKarteProps {
+interface KartefuerWetterProps {
     ort: string;
     lat: number;
     lng: number;
@@ -24,7 +24,7 @@ function temperaturBalken(
     return { left: `${left}%`, width: `${Math.min(width, 100 - left)}%` };
 }
 
-function WetterKarte({ ort, lat, lng }: WetterKarteProps): React.JSX.Element {
+function KartefuerWetter({ ort, lat, lng }: KartefuerWetterProps): React.JSX.Element {
     const { status, wetter, fehler, neuLaden } = useWetter(ort, lat, lng);
 
     if (status === 'loading') {
@@ -140,4 +140,4 @@ function WetterKarte({ ort, lat, lng }: WetterKarteProps): React.JSX.Element {
     );
 }
 
-export default WetterKarte;
+export default KartefuerWetter;
