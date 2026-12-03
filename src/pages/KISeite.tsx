@@ -7,7 +7,6 @@ import { useSitzung } from '../funcandreacts/SitzungKontex';
 import BriefingGenerator from '../komponenten/ki/BriefingGenerator';
 import ChatBox from '../komponenten/ki/ChatBox';
 import GespeicherteBriefings from '../komponenten/ki/GespeicherteBriefings';
-
 function KiSeite(): React.JSX.Element {
     const { angemeldet, sitzung } = useSitzung();
     const [aktualisierung, setAktualisierung] = useState<number>(0);
@@ -30,11 +29,9 @@ function KiSeite(): React.JSX.Element {
                     Entwicklungsserver neu starten.
                 </p>
             )}
-
             <BriefingGenerator onGespeichert={() => setAktualisierung((wert) => wert + 1)} />
             <GespeicherteBriefings key={aktualisierung} aktualisierung={aktualisierung} />
             <ChatBox />
-
             <p className="ki-quelle">
                 <small>
                     KI-Modell: {kiModellName()} (Google Gemini API). Der API-Schlüssel wird sicher über
