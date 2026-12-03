@@ -10,7 +10,7 @@ Mit „Korea & Japan 2027” entwickeln wir eine interaktive Webanwendung, die u
 Die Idee ist eine Erweiterung des Sommerprojekts, das aus meinem Sommerurlaub mit Freunden in Korea und Japan entstanden ist. Beim Organisieren solcher Gruppenreisen fallen zahlreiche Aufgaben an, 
 darunter die Planung und Koordination von Unterkünften, Sehenswürdigkeiten, Transportmöglichkeiten, Tagesprogrammen sowie die Verwaltung gemeinsamer Ausgaben.Mithilfe des Projekts sollen diese Informationen nicht mehr auf verschiedene Anwendungen und Dokumente verteilt werden, 
 sondern in einer zentralen Plattform gebündelt werden. Dadurch sollen die Planung, der Informationsaustausch und die Zusammenarbeit innerhalb der Reisegruppe effizienter und übersichtlicher gestaltet werden.
-Dies ermöglicht einen übersichtlichen und gemeinsamen Zugriff für alle Reisenden.Als Basis nutzten wir meine im Rahmen von ESA 1 entwickelte Reiselösung. Für ESA 2 erweitern wir diese um eine React-basierte Architektur, eine externe Wetter-API und einen KI-gestützten Reiseassistenten.
+Dies ermöglicht einen übersichtlichen und gemeinsamen Zugriff für alle Reisenden. Als Basis nutzten wir meine im Rahmen von ESA 1 entwickelte Reiselösung. Für ESA 2 erweitern wir diese um eine React-basierte Architektur, eine externe Wetter-API und einen KI-gestützten Reiseassistenten.
 
 Projektlinks
 
