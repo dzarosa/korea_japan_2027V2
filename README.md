@@ -352,4 +352,4 @@ Dies könnte eine sinnvolle zukünftige Erweiterung sein.
 
 2. Ein neuer lighthouse-Accesibility-Report ist erstellt worden mit eine Score von 96/100
    
-3. User Administrator password admin / User Test password test - falls die Überprüfung stattfinden sol
+3. User Administrator password admin / User Test password test - falls die Überprüfung stattfinden soll
