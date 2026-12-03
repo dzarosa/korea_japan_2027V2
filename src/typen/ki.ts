@@ -29,7 +29,6 @@ export interface GeminiStreamChunk {
         };
     }[];
 }
-
 // Ein gespeichertes KI-Briefing zu einem Reisetag
 export interface GespeichertesBriefing {
     id: string;
