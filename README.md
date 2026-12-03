@@ -323,7 +323,7 @@ Während der Entwicklung wurde Copilot (da er bereits in Visual Studio vorhanden
 | Copilot | Ergänzung und Anpassung einzelner Elemente in `design.css` | Verbesserung der Benutzeroberfläche, des Layouts und der visuellen Konsistenz |
 | Copilot | Aufteilung einer bestehenden Datei in zwei separate Komponenten (`AdminDashboard` und `BenutzerDashboard`) | Verbesserte Modularität, Übersichtlichkeit und Wartbarkeit des Quellcodes |
 
-Die KI wurde ausschließlich als unterstützendes Hilfsmittel eingesetzt.Die von Copilot vorgeschlagenen Änderungen wurden überprüft, eigenständig bewertet, bei Bedarf angepasst und anschließend in die Anwendung integriert.
+Die KI wurde ausschließlich als unterstützendes Hilfsmittel eingesetzt. Die von Copilot vorgeschlagenen Änderungen wurden überprüft, eigenständig bewertet, bei Bedarf angepasst und anschließend in die Anwendung integriert.
 
 # 10 Deployment über GitHub Pages
 
